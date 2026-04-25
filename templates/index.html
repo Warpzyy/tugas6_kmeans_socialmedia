@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>Social Media Analytics - K-Means</title>
+    <style>
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: #0f172a; 
+            color: #f8fafc;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        .glass-card { 
+            background: rgba(30, 41, 59, 0.7); 
+            backdrop-filter: blur(10px); 
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+            border-radius: 20px; 
+            padding: 40px; 
+            box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+            width: 100%;
+            max-width: 500px;
+        }
+        .header-gradient {
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .form-control {
+            background-color: rgba(15, 23, 42, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 12px;
+            border-radius: 10px;
+        }
+        .form-control:focus {
+            background-color: rgba(15, 23, 42, 0.8);
+            color: white;
+            border-color: #38bdf8;
+            box-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+        }
+        .btn-custom { 
+            background: linear-gradient(90deg, #6366f1, #a855f7); 
+            border: none; 
+            color: white; 
+            padding: 12px; 
+            border-radius: 10px; 
+            font-weight: 600;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+        .btn-custom:hover { 
+            opacity: 0.9; 
+            transform: scale(1.02); 
+            color: white;
+        }
+        .icon-box {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container d-flex justify-content-center">
+        <div class="glass-card text-center">
+            <div class="icon-box">📊</div>
+            <h1 class="header-gradient">Social Media Clustering</h1>
+            <p class="text-secondary mb-4">Segmentasi Pengguna Berdasarkan Pola Interaksi (Likes, Shares, Comments)</p>
+            
+            <form action="/proses" method="POST">
+                <div class="text-start mb-3">
+                    <label class="form-label small text-info">Tentukan Jumlah Cluster (K):</label>
+                    <input type="number" name="k_value" class="form-control" placeholder="Contoh: 3" min="2" max="10" required>
+                    <div class="form-text text-secondary" style="font-size: 0.75rem;">
+                        *Masukkan angka minimal 2 berdasarkan hasil analisis Elbow.
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-custom w-100 shadow">Jalankan Analisis Sekarang</button>
+            </form>
+            
+            <div class="mt-4 pt-3 border-top border-secondary">
+                <p class="small text-muted mb-0">Tugas Akhir Praktikum Big Data</p>
+                <p class="small text-muted"><strong>Wifa Saputra Mahendra - 301240063</strong></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
